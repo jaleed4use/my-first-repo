@@ -1,0 +1,10 @@
+I am jaleed Mekkekat, an IT Infrastructure & Support Specialist with 12+ years of experience in Saudi Arabia, supporting Microsoft 365, Azure, Intune, and on-prem systems. I started my career as a technician and grew into infrastructure support by continuously upgrading my skills. I enjoy solving technical issues, improving systems, and helping users work efficiently
+
+One IT Concept I Recently Learned
+
+Cloud Identity & Access Management (IAM) in Microsoft Azure — how user identities, roles, and security policies are managed in a cloud environment.
+
+Real-World Example
+
+I learned how to use Conditional Access and MFA in Azure AD to secure user logins.
+For example, enabling MFA for all employees and restricting access so only trusted devices can sign in. This improves security and protects company data when employees work remotely.
